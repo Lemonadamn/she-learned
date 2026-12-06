@@ -55,17 +55,17 @@ body{
 .jump{height:100svh;background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .jump-img{
   position:absolute;left:50%;top:50%;
-  width:100%;height:100%;object-fit:cover;
-  transform:translate(-50%,62%) scale(.5);
+  width:100%;height:auto;object-fit:fill;
+  transform:translate(-50%,62%) scale(.62);
   opacity:0;filter:brightness(2.6) contrast(1.05);
   will-change:transform,opacity;
 }
 .jump.play .jump-img{animation:rush .6s cubic-bezier(.1,.9,.2,1) forwards}
 @keyframes rush{
-  0%{opacity:0;transform:translate(-50%,62%) scale(.5)}
+  0%{opacity:0;transform:translate(-50%,62%) scale(.62)}
   16%{opacity:1}
-  72%{transform:translate(-50%,-50%) scale(1.06)}
-  100%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}
+  72%{transform:translate(-50%,-50%) scale(1.12)}
+  100%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}
 }
 
 /* ── 3 门外 ── */
