@@ -110,7 +110,12 @@ function update() {
 
   maybeJump();
   revealPolaroids();
-  maybeLine();
+
+  // 她的一句话：按章节进度淡入
+  const ep = progress(endSec);
+  const lo = clamp01((ep - 0.04) / 0.18);
+  line.style.opacity = String(lo);
+  line.style.transform = `translateY(${((1 - lo) * 12).toFixed(1)}px)`;
 
   // 门：推进 + 光溢出
   const dp = progress(doorSec);
@@ -118,7 +123,9 @@ function update() {
   doorImg.style.transform = `scale(${scale})`;
   seam.style.opacity = String(0.35 + clamp01(dp / 0.7) * 0.65);
   seam.style.transform = `scaleY(${(1 + dp * 3).toFixed(2)})`;
-  flash.style.opacity = String(clamp01((dp - 0.86) / 0.14) * 0.96);
+  const fp = clamp01((dp - 0.72) / 0.28);
+  flash.style.opacity = String(fp);
+  flash.style.transform = `scale(${(1 + fp * 1.1).toFixed(3)})`;
   doorHint.style.opacity = String(clamp01(1 - dp * 2.4));
 }
 
