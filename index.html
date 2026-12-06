@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#05070a">
+<title>她学会了</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 0 · 卧室 -->
+<section class="sec intro" id="s-intro">
+  <div class="room-dark"></div>
+  <div class="intro-label">23:41 · 卧室</div>
+  <div class="phone" id="phone">
+    <div class="phone-screen">
+      <div class="statusbar"><span id="clock">23:41</span><span class="bars">▮▮▮</span></div>
+      <div class="feed" id="feed-wrap">
+        <img class="feed-img on" data-i="0" src="img/d1.webp" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="hint" id="hint">往下滑</div>
+</section>
+
+<!-- 1 · 监控（滚动驱动换画面） -->
+<section class="sec cam" id="s-cam">
+  <div class="cam-sticky">
+    <div class="phone big">
+      <div class="phone-screen">
+        <div class="statusbar"><span id="clock2">03:10</span><span class="bars">▮▮▮</span></div>
+        <div class="feed" id="feed2">
+          <img class="feed-img on" data-i="0" src="img/d1.webp" alt="">
+          <img class="feed-img" data-i="1" src="img/d2.webp" alt="">
+          <img class="feed-img" data-i="2" src="img/d3.webp" alt="">
+          <img class="feed-img" data-i="3" src="img/d4.webp" alt="">
+          <img class="feed-img" data-i="4" src="img/d9.webp" alt="">
+        </div>
+      </div>
+    </div>
+    <div class="cap" id="cap">客厅</div>
+  </div>
+</section>
+
+<!-- 2 · 突脸 -->
+<section class="sec jump" id="s-jump">
+  <img class="jump-img" src="img/d10.webp" alt="">
+</section>
+
+<!-- 3 · 门外 -->
+<section class="sec noise" id="s-noise">
+  <div class="noise-label">03:12 · 门外有声音</div>
+</section>
+
+<!-- 4 · 门 -->
+<section class="sec door" id="s-door">
+  <div class="door-sticky">
+    <img class="door-img" src="img/door.webp" alt="">
+    <div class="seam" id="seam"></div>
+    <div class="flash" id="flash"></div>
+    <div class="door-hint" id="doorHint">推开门</div>
+  </div>
+</section>
+
+<!-- 5 · 她 -->
+<section class="sec end" id="s-end">
+  <img class="end-img" src="img/e1.webp" alt="">
+  <div class="line" id="line">「主人，欢迎回家。」</div>
+</section>
+
+<!-- 6 · 相册 -->
+<section class="sec album" id="s-album">
+  <div class="album-inner">
+    <figure class="polaroid"><img src="img/p1.webp" alt=""></figure>
+    <figure class="polaroid tilt-l"><img src="img/p2.webp" alt=""></figure>
+    <figure class="polaroid"><img src="img/p4.webp" alt=""></figure>
+    <figure class="polaroid tilt-r"><img src="img/p3.webp" alt=""></figure>
+    <figure class="polaroid"><img src="img/p5.webp" alt=""></figure>
+    <figure class="polaroid tilt-l"><img src="img/p6.webp" alt=""></figure>
+  </div>
+</section>
+
+<!-- 7 · 监控相册 -->
+<section class="sec reel" id="s-reel">
+  <button class="reel-btn" id="reelBtn">监控相册</button>
+  <div class="reel-grid" id="reelGrid">
+    <figure><img src="img/h1.webp" alt=""></figure>
+    <figure><img src="img/h2.webp" alt=""></figure>
+    <figure><img src="img/h3.webp" alt=""></figure>
+    <figure><img src="img/h4.webp" alt=""></figure>
+  </div>
+</section>
+
+<script src="story.js"></script>
+</body>
+</html>
